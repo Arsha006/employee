@@ -1,0 +1,57 @@
+:root {
+  --coffee-50: #f7efe9;
+  --coffee-100: #efdfd3;
+  --coffee-200: #e6cfc0;
+  --coffee-300: #d4b19a;
+  --coffee-400: #b78a66;
+  --coffee-500: #9b5f34;
+  --coffee-600: #7f4a2a;
+  --coffee-700: #5f361f;
+  --coffee-800: #402414;
+  --coffee-900: #2b1209;
+}
+
+body {
+  background: linear-gradient(180deg, var(--coffee-50), var(--coffee-100));
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Navbar */
+.navbar-coffee {
+  background: linear-gradient(90deg, var(--coffee-700), var(--coffee-500));
+}
+
+.navbar-coffee .nav-link {
+  color: #fff !important;
+}
+
+.navbar-coffee .navbar-brand {
+  font-weight: 600;
+}
+
+/* Titles */
+.coffee-title {
+  color: var(--coffee-900);
+}
+
+/* Table */
+.table-coffee thead th {
+  background: linear-gradient(90deg, var(--coffee-300), var(--coffee-200));
+  color: var(--coffee-900);
+}
+
+.table-coffee tbody tr:nth-child(odd) {
+  background: rgba(155,95,52,0.06);
+}
+
+/* Form card */
+.form-coffee {
+  border: 1px solid rgba(0,0,0,0.06);
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,250,245,0.9));
+}
+
+/* Small responsive tweak */
+@media (max-width: 576px) {
+  .navbar-coffee .nav-link { font-size: 0.95rem; }
+}
